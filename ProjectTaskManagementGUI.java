@@ -144,8 +144,7 @@ public class ProjectTaskManagementGUI extends JFrame {
             searchField.setText("");
             refreshTable();
         });
-
-        return panel;
+            return panel;
     }
 
     // Method para maghimo sa project panel sa left side
