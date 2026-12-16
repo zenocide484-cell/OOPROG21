@@ -119,7 +119,7 @@ public class ProjectTaskManagementGUI extends JFrame {
     JPanel makeTopPanel() {
         JPanel panel = new JPanel(new BorderLayout());
 
-        // I-display ang title sa system
+        // ang title sa system
         JLabel title = new JLabel("Project and Task Management System");
         title.setFont(new Font("Arial", Font.BOLD, 20));
         panel.add(title, BorderLayout.WEST);
