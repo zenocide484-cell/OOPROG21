@@ -161,7 +161,7 @@ public class ProjectTaskManagementGUI extends JFrame {
         // I-display ang listahan sa mga project
         panel.add(new JScrollPane(projectList), BorderLayout.CENTER);
 
-        // Panel para sa Add ug Delete buttons
+        
         JPanel buttons = new JPanel(new GridLayout(1, 2, 5, 5));
         JButton addButton = new JButton("Add");
         JButton deleteButton = new JButton("Delete");
