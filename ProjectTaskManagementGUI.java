@@ -52,7 +52,7 @@ public class ProjectTaskManagementGUI extends JFrame {
         // Method para ma-compute ang percentage sa project progress
         int progress() {
             if (tasks.size() == 0) {
-                return 0; // Kung walay task, zero ang progress
+                return 0; 
             }
             return count("Done") * 100 / tasks.size();
         }
