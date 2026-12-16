@@ -46,7 +46,7 @@ public class ProjectTaskManagementGUI extends JFrame {
                     total++;
                 }
             }
-            return total; // Ibalik ang total nga ihap
+            return total; 
         }
 
         // Method para ma-compute ang percentage sa project progress
