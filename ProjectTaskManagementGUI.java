@@ -71,7 +71,7 @@ public class ProjectTaskManagementGUI extends JFrame {
     DefaultTableModel tableModel;
     JTable taskTable;
 
-    // Text field para sa pag-search og task
+    
     JTextField searchField = new JTextField(12);
 
     // Labels para sa project title ug task summary
