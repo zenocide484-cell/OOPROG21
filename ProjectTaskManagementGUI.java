@@ -507,7 +507,9 @@ public class ProjectTaskManagementGUI extends JFrame {
 
             // I-display ang task kung walay search keyword
             // O kung ang task title adunay matching keyword
-            if (keyword.isEmpty() || t.title.toLowerCase().contains(keyword)) {
+            if (keyword.isEmpty() ||
+    t.title.toLowerCase().contains(keyword) ||
+    t.assignedTo.toLowerCase().contains(keyword)) {
 
                 // I-add ang task sa displayed task list
                 shownTasks.add(t);
