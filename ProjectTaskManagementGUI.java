@@ -352,15 +352,28 @@ public class ProjectTaskManagementGUI extends JFrame {
     // Method para usbon ang status sa task ngadto sa Done
     void markDone() {
 
-        // Kuhaon ang selected task
-        Task t = getSelectedTask();
+    Task t = getSelectedTask();
 
-        if (t != null) {
+    if (t != null) {
+
+        int confirm = JOptionPane.showConfirmDialog(
+            this,
+            "Are you sure you want to mark this task as Done?",
+            "Confirm Task Completion",
+            JOptionPane.YES_NO_OPTION
+        );
+
+        if (confirm == JOptionPane.YES_OPTION) {
             t.status = "Done";
             refreshTable();
+
+            JOptionPane.showMessageDialog(
+                this,
+                "Task successfully marked as Done!"
+            );
         }
     }
-
+}
     // Method para mag-delete sa selected task
     void deleteTask() {
 
